@@ -1,12 +1,166 @@
 [
     {
-        "title": "‘2026 MBC 가요대제전’ 스키즈·TXT·아이브·A2O 등 38팀 출격…11개 컬래버 무대 - 싱글리스트",
+        "title": "美 스트레이 키즈, 日 투모로우바이투게더, 中 태연 '한터 1위' - 전자신문",
+        "date": "2027-01-01",
+        "category": "News",
+        "desc": "メディア(KR): 전자신문",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wNms2eE5vYmNLUHdEU1h1bVVxQmRXNWRENmVSQ2dWYTlPTnlPTzZlUnpUVTRRaTZlZ21taUhNLVBublVuT0JwU2ZhZXN4dw?oc=5",
+        "id": 1
+    },
+    {
+        "title": "AI용 안내 파일 llms.txt, 사이트 433곳 중 77%가 게시 - AI 매터스",
+        "date": "2027-01-01",
+        "category": "News",
+        "desc": "メディア(KR): AI 매터스",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JZUJWc2VaT0FQSmJEUTFpT3pZQjlucGItUTJpbWgtSFUwOEtuZFozYUdNdjd3cV9SQTlMcDhGR2JoUG1HQjZEczN4djZTdDlyaVFTRg?oc=5",
+        "id": 2
+    },
+    {
+        "title": "미국 스트레이 키즈·일본 TXT·중국 태연, 한터 차트 1위 - 비즈엔터",
+        "date": "2027-01-01",
+        "category": "News",
+        "desc": "メディア(KR): 비즈엔터",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHLWVNbGxJLUJpdzBGMFhlUU1NbktMWTlFTkRHVWRRaENoQjVyUHZEWk9oOGE4WUw0SGZXN2lvS3pMUXA3SE0xcS1FODhCWmlJbkpKZmV3?oc=5",
+        "id": 3
+    },
+    {
+        "title": "TXT — TOMORROW X TOGETHER Sweeps Year-End Stages in Korea and Japan - The Korea Daily",
+        "date": "2027-01-01",
+        "category": "News",
+        "desc": "メディア(US): The Korea Daily",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wclVGbmYta25kbEJhOWZJNU5sVFpSREVMcEF4dkhlaWtfTXFuczNCSGxmYjl4Rmo2cVphYkl0TXYyQVZtckZPTjJELVN4TkVyR2MxcWhXdms0VEc1cVdOS1d2cUJRM0dHTVE?oc=5",
+        "id": 4
+    },
+    {
+        "title": "Tomorrow X Together Sweeps Year-End Stages in South Korea and Japan - 조선일보",
+        "date": "2027-01-01",
+        "category": "News",
+        "desc": "メディア(US): 조선일보",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDdTeExuNEVTanJGenpITC1RU1dHaGFlVDk3VzdvZldKZmRybUJSaVRDQUpCbVZhdEE1LThWQ2tNU3lqcHBld3p2RG9Pak5RNHZ5RV9UREhuczRvU2UxbmNranR2a3FTYld5dXVZSVZXMDF3S2JaeG1IUmg0ZFJ6dlA1aEZIQjBKajhQUnRB?oc=5",
+        "id": 5
+    },
+    {
+        "title": "TOMORROW X TOGETHER dominates year-end stages in Korea and Japan in eighth year - Chosunbiz",
+        "date": "2027-01-01",
+        "category": "News",
+        "desc": "メディア(US): Chosunbiz",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjNDYzFvYnRFYzZFZDVMVlEtaG1hbUxMVGJYNGx5dmxJemhheHpWM0F6TnZyRzBTOGwtbngtQl9YQnpwWEl3N2tIZzdWMUFYbjVrRmJweDh4TTJNNUVPeC1iaTZTUENmMDZDc2V3N01iemgzSlJjMUVyazlDNE5zOEtGUW5UQl900gGcAUFVX3lxTE5WRUxzVUk1SVc2M1RUN0ctQ2NCNDJhYktqV0Y0Q19ocUpKM2E1NTJfb0NSNDBJVHp4RUd6ZTZZZlFYV2o5Wm5ieVJCcDN3blNCeXd1eF9fRDU1cnd5SU1WdUxVSlItLTBvaE1jdml1T0wxMUwxTjJBRFpvZ090Y196LVBzT3ZTODcyRkpPcEE1cHd1cjE0Q0JlN3RZVA?oc=5",
+        "id": 6
+    },
+    {
+        "title": "【公式】＜MOA Membership (JP)限定＞TOMORROW X TOGETHER 新年グリーティングメッセージ到着",
+        "date": "2027-01-01",
+        "category": "News",
+        "desc": "公式カテゴリ: [MEMBERSHIP]",
+        "importance": "medium",
+        "url": "https://txt-official.jp/news/4d26765ca4fa",
+        "badge": "OFFICIAL",
+        "id": 7
+    },
+    {
+        "title": "TOMORROW X TOGETHER、韓日年末ステージ席巻…デビュー8年目の底力 - 조선일보",
         "date": "2026-12-31",
         "category": "News",
-        "desc": "メディア(KR): 싱글리스트",
+        "desc": "メディア(JP): 조선일보",
         "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hOGU2LXBMRUUwX2czYzJ6TUNBbjZ4RmZ2bHoxZURfQi1waE5WeFFUUXFob2puS3FTRWxfNEt2M0laeUp4a0ZfaVB0WmZJb2JmMnBVeG9YOUc1TXNCUGV6WjdyQ1h4UQ?oc=5",
-        "id": 1
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnF4cU1PUDE3RVpJSTU5X0xWdVVPN3BvaXBPQ0VlQ2pydzJqWjZ0d0Z0SWk1a1VNd3c4Q2pLY0VXcDlrY3Z6V1RBaExRd2l6ZmtkWTJ0TncwY25UVU4yTWpDdGlueVBvbG9tYldIZ3N4d0pPUkFUeDJUR1dwWUlWZGg5Z3dsdks4SEVWZUVR?oc=5",
+        "id": 8
+    },
+    {
+        "title": "투모로우바이투게더 ‘러브 랭귀지’, 日 주요 음원 차트 1위 - JTBC",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(KR): JTBC",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0hKZjF1bnhqQzRHRWJ5YUs3OGxCWW9NY1ZfcUY2S19uUkFNZmM0SlFyUGV4ZXc0UHd5R2NmSGJZZWlzdmpNYjZfXzdSbUtub1Jmc3lORkRNZjh5UGM2dU5GSERYWHNWbUtnSWlhMl9mbUp4b0V5WVd6N1NSdkU3aTY0cnlnaE9xbXdkaGdyRlZUWWQtb3RKZA?oc=5",
+        "id": 9
+    },
+    {
+        "title": "투모로우바이투게더, 지상파 연말 무대 싹쓸이한 8년 차 존재감 - 톱스타뉴스",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(KR): 톱스타뉴스",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dFpXbXlmYWpiYjlqdzV4REtIM1YzYWZDb1IxVDR5Rl9jN0FuQ3lhVk9KTHJRQXlkY1MweVpmY3BXSzF0b0QxWUhlMFN3dTV0dklHMmptN015cEs4M3RCUTBfd3pPZ2FtSVAySkw2X2RJdw?oc=5",
+        "id": 10
+    },
+    {
+        "title": "투모로우바이투게더, 한·일 연말 무대 올킬..데뷔 8년 차 저력 - OSEN",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(KR): OSEN",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0MTNBM0sxcEdKOE53SlhEZ0tremFHYmNLWnpwVUwtWEtVTzBoR3lGX09CcmstM0JfMm9WWVdmS28zblZuYnhSdDlaOEVuaTFQN29yTg?oc=5",
+        "id": 11
+    },
+    {
+        "title": "[취재.txt] ‘모두의 구름’도 키울 수 있을까 - 컴퓨터월드",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(KR): 컴퓨터월드",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16NEtwaE13WHRBODZXXzlwMVR3TEJoUHM3OVZaLW9BaURyUlJ0T2ZIdFh2UmtqMnFTeFh1UlBGVXVDYThQX2dVU0dRS2tmQ3o1SDJXelYycGpBSHY0WUNBQXFiQXBMTTEtRXVJYg?oc=5",
+        "id": 12
+    },
+    {
+        "title": "투모로우바이투게더, 한일 연말 무대 석권 - bnt뉴스",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(KR): bnt뉴스",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55NlhWZEtTd3BUNVE2MFlnYUlXM3BiQ0pGOHVaWTVpRDc5Vl9jUzVMM0lQbl9WeUZ2Yk5hbU5scnpBZDg0ZDVLaUZjYjZYcWhrS05QdnoyUG51eC1hUHNMN1dfU3k?oc=5",
+        "id": 13
+    },
+    {
+        "title": "[공지] TOMORROW X TOGETHER ‘PERFECT STORM’ 발매 기념 음원 다운로드 이벤트 당첨자 안내 - Weverse",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(KR): Weverse",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SVDJseFo1OFhZdEtfYjFPWjl5bjBlcFVjeFZLcFBtUFJyU2pqaGo1aWplQmxzQU9RNVFvMlVjTUVPR2VFMFUzaFhSNA?oc=5",
+        "id": 14
+    },
+    {
+        "title": "스트레이 키즈·TXT·태연, 美·日·中 한터 국가별 차트 1위 - 톱스타뉴스",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(KR): 톱스타뉴스",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFNmNROGtYY2NUZEJOREw3Z0hWYm04LXZ3UHdycmlJTURYMzA2anZ6czB3Mzl2b2VPMG9PdW01QkFYZVlXaktab1VGUkVHaDdlYXN6aVdZQlliNU9BYVBJRzY0Q202aHdMSDdBenlMVmwtQQ?oc=5",
+        "id": 15
+    },
+    {
+        "title": "[NOTICE] Winner Announcement for TOMORROW X TOGETHER ‘PERFECT STORM’ MV Watch EVENT - Weverse",
+        "date": "2026-12-31",
+        "category": "Comeback",
+        "desc": "メディア(US): Weverse",
+        "importance": "high",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVVJ6M2wtbkliQzdSUlAzMF9zYlNaanQza2t0TXdOM21fT1gtNFlVZkN6WmRDYkJ1NGJXLUM5NkZSTkVGa3prWEhKUQ?oc=5",
+        "id": 16
+    },
+    {
+        "title": "WeverseTXT Media - Happy New Year 2027 | T:TIME | TXT (투모로우바이투게더 - Weverse",
+        "date": "2026-12-31",
+        "category": "News",
+        "desc": "メディア(US): Weverse",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RRVduaG8xZTdaek81WXdOalBIWTZYTDlKTVM4TXd2VnVTTk5KbUVzQlpnMU9lNGcxaWl3U2p5VDYtaFA4WUMzblpoZk50eDdwZUsyR3FmMndqT0t1N2c?oc=5",
+        "id": 17
+    },
+    {
+        "title": "TOMORROW X TOGETHER、東京ドーム公演2日目生配信決定 5度目のワールドツアー - 山陽新聞",
+        "date": "2026-12-30",
+        "category": "Live",
+        "desc": "メディア(JP): 山陽新聞",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HYmxpbGltNnp6Z3ltQ1dvMUxIc09oMzBuNFdTaWpnVlQ4ZC1ndGplWGxTdVprdWVaQlFIby1qQndKSGVmTUM3TmhQS3MxVUcyRWc?oc=5",
+        "id": 18
     },
     {
         "title": "大晦日はStray Kids・ENHYPEN・TXTをU-NEXTで｜MBC歌謡大祭典の男性17組と見方 - BANGER!!!（バンガー!!!）映画評論・情報サイト",
@@ -15,34 +169,7 @@
         "desc": "メディア(JP): BANGER!!!（バンガー!!!）映画評論・情報サイト",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Pcjdxa0tOVWVKTVo4OGVGNXUwaWFxVm1CZWZZNVV6TnlWeEhIRWxGM2x6a0hoQ2lQU084V2U3MnM3bFpyRGNOLWR3?oc=5",
-        "id": 2
-    },
-    {
-        "title": "TWICEジヒョ、TXT、WayVらが集結！「D AWARDS 2027」がU-NEXTで見放題独占生配信 | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
-        "date": "2026-12-30",
-        "category": "News",
-        "desc": "メディア(JP): 風傳媒日本語版",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84VFlIcWNSZldCYlprc0xManNmWFBmYTNxVlhnRWpWRGF0ME9OeGVBS0tZbzNLWENfT3piT3lwdFBrTGRPSzktRHZVYmVzem55?oc=5",
-        "id": 3
-    },
-    {
-        "title": "투모로우바이투게더 ‘러브 랭귀지’, 日 주요 음원 차트 1위 - JTBC",
-        "date": "2026-12-30",
-        "category": "News",
-        "desc": "メディア(KR): JTBC",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0hKZjF1bnhqQzRHRWJ5YUs3OGxCWW9NY1ZfcUY2S19uUkFNZmM0SlFyUGV4ZXc0UHd5R2NmSGJZZWlzdmpNYjZfXzdSbUtub1Jmc3lORkRNZjh5UGM2dU5GSERYWHNWbUtnSWlhMl9mbUp4b0V5WVd6N1NSdkU3aTY0cnlnaE9xbXdkaGdyRlZUWWQtb3RKZA?oc=5",
-        "id": 4
-    },
-    {
-        "title": "TXT, 美 ‘빌보드 200’ 55계단 역주행 - 스포츠동아",
-        "date": "2026-12-30",
-        "category": "News",
-        "desc": "メディア(KR): 스포츠동아",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kdkJuTTJwNDBuMDA0RGlic0RmUHp6dTQ5VVFJcVl5dWZ3RHRpaGU1bFpiZG95YlNvU25ia3N3dHlYRURIcXhUSHVyNnJTVHBReHBUZWFhT3hFeTlCRDdRQVJUSlNaVG8xZ2R3ZjFn?oc=5",
-        "id": 5
+        "id": 19
     },
     {
         "title": "투모로우바이투게더, 빌보드200 ‘55계단’ 껑충…5주째 인기 - 맥스무비",
@@ -51,7 +178,7 @@
         "desc": "メディア(KR): 맥스무비",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5LS1CdGdsWjZaS0JBRHlKU3AtUHdzMi1fSGtyRDV5eDE4MG93d0hCVm82RHZ3WjJGdVZNYml4ME1WTEZlbWV3Yk9JYm9OWFZwa2hRcHRRb3NLTHg3d0NpUUtVZHZ4SDdGdF84?oc=5",
-        "id": 6
+        "id": 20
     },
     {
         "title": "투모로우바이투게더, 美 ‘빌보드 200’ 55계단 상승…5주 연속 차트인 - 매일경제",
@@ -60,25 +187,7 @@
         "desc": "メディア(KR): 매일경제",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oNDlNekhjRmdWeks5Q0dWX1c0OFpyNEppdFlKS2NzX0djb3pYcEhrV0NYNzBLcThFMWZFek8xVGRVZV9xTXlpQThfUTFua1hnazNJ?oc=5",
-        "id": 7
-    },
-    {
-        "title": "발매 5주 차에 55계단 껑충...TXT 'PERFECT STORM' 빌보드 역주행 - 더쎈뉴스",
-        "date": "2026-12-30",
-        "category": "News",
-        "desc": "メディア(KR): 더쎈뉴스",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nbUdENDh1T3BobkY5ejRUU25wU2R0bVRRclp2UzEyVV9PcnJWbkU5WGRTeEVPZVJZRGg5ZElSejlOeFJmM1h5RDlBT3NoSFZiVjNNbnN0eUhsN2I5MXBTa2QwbERRRjJ1?oc=5",
-        "id": 8
-    },
-    {
-        "title": "위버스 TXT Media - WORLD TOUR ‘STEAL THE WI - Weverse",
-        "date": "2026-12-30",
-        "category": "Live",
-        "desc": "メディア(KR): Weverse",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxT0dFUlMxaXZ0d1J6UGNMNGxCZGhQVWxiN3NZNEU3dTBNUURvcTVxYk9UdVl3T0x0cU9UT3ladm05Rkx4dEkxT20xazhMLVVBWDJROEhQOVloQQ?oc=5",
-        "id": 9
+        "id": 21
     },
     {
         "title": "투모로우바이투게더(TXT) 미니 9집, 美 빌보드 메인 앨범차트서 55계단 반등! - 스포츠경향",
@@ -87,16 +196,16 @@
         "desc": "メディア(KR): 스포츠경향",
         "importance": "high",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FZ0w5ZUoyLUVpLXluYVRwVy0zczRpNGhLNi1lWTI4R1dvNzNOYmNzRkgzLS1wTExpa294Zm9tWUtsY0Rybm5ZbkpLVVFxUE51ajM4b0dhMDFZRDRQOHfSAWNBVV95cUxOT3o0dG1VSzBxaFRKVzFsaVY2aU1ySVBSbWYydE1DUk04NWpFbGJ5SGljcVN4UFJnTFlVaURWOUl5LXRZRWg0UXhCMHJMNFh1ZlZJeFJ1enRJb0p6WnQzOWk3X0E?oc=5",
-        "id": 10
+        "id": 22
     },
     {
-        "title": "투모로우바이투게더, 미니 9집 美 빌보드 메인 앨범차트서 55계단 상승 - entersia.net",
+        "title": "TXT, 美 ‘빌보드 200’ 55계단 역주행 - 스포츠동아",
         "date": "2026-12-30",
-        "category": "Comeback",
-        "desc": "メディア(KR): entersia.net",
-        "importance": "high",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mZWNBNnFTNFVOZFhQc013bDl0dEhVZk5YU08xb0poY3U2alktbEswY2J4RndLeDJhODhzR1FaVDd4QlZBVkVELVF4QTRmeE4wbU5Z?oc=5",
-        "id": 11
+        "category": "News",
+        "desc": "メディア(KR): 스포츠동아",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kdkJuTTJwNDBuMDA0RGlic0RmUHp6dTQ5VVFJcVl5dWZ3RHRpaGU1bFpiZG95YlNvU25ia3N3dHlYRURIcXhUSHVyNnJTVHBReHBUZWFhT3hFeTlCRDdRQVJUSlNaVG8xZ2R3ZjFn?oc=5",
+        "id": 23
     },
     {
         "title": "투모로우바이투게더, 美 '빌보드 200' 124위..5주 연속 차트인 - 머니투데이",
@@ -105,16 +214,25 @@
         "desc": "メディア(KR): 머니투데이",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQlpmdUJHak02WWp3c2otWC16TTBZYmk4SVhLNDhxZTNXZTRqZGNSQkpvcTBUNno3MFljMVhYWVJjbjItWUVLOWVCc09BX2h4LXBXRmpPR0pGbmhfM2d0eWg3b3VabnFRdFdONjdFWEc1d2vSAXhBVV95cUxNZ1dIcXpvSXJMSFhHNHVVN1B4NWVseEhaVk9tOHZfTWNwS0ttN01CLVlqTjFKVXQ0UFIyNkNCTUdHM19veFRkc1ctT2M5QmF0QWRrLVRMWERuMERpYTNGNGRBQXZjazFzTl9xMnlLWThoX3p3c2V4REo?oc=5",
-        "id": 12
+        "id": 24
     },
     {
-        "title": "투모로우바이투게더, 빌보드200 55계단 재도약 - 톱스타뉴스",
+        "title": "TXT leaps back onto Billboard 200 - The Korea Herald",
         "date": "2026-12-30",
         "category": "News",
-        "desc": "メディア(KR): 톱스타뉴스",
+        "desc": "メディア(US): The Korea Herald",
         "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02RC1hQzg3T29PLUFveVlJT2lFODhsTDJONHotOXVPVjNwYW5RZHpFY1hFM2lrckx5dUoxQmdrZzBSeFlHR0NTLTVKd2ZvSHFBT2FIazJBeXZLdmxSekVLZGlERERnM3VhVndpLURhZ0I5Zw?oc=5",
-        "id": 13
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tLU1vYnhYd2lTd0pyV2wxajRlcjdMYUxjakozQl9JYUhHS0xvaHZuejFvYkFYWU52d1lKTmF5cjlqaV9HTS1nMDQ5dEE1YXoxWW8wMlZJdw?oc=5",
+        "id": 25
+    },
+    {
+        "title": "Tomorrow X Together vs 'The Most Impossible TXT Quiz' (2020) - IMDb",
+        "date": "2026-12-30",
+        "category": "News",
+        "desc": "メディア(US): IMDb",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lZ2ZuU0VrVGl2ZEJWbHJYcFh1UWZ2RE1QMDJPcjFYRHhkRHBpRlhlbTRHaTlfZ2RZYTVnZmZYa2U4NHY0UjFHNGswRTF3V3o2U1dTMFlVekFCSlJqc3lqcVpIT0xFdjEzWjllMV82dERqa3Jr?oc=5",
+        "id": 26
     },
     {
         "title": "【公式】TOMORROW X TOGETHER ‘PERFECT STORM’ プレミアムサイン会(Membership限定) 観覧枠 応募受付取りやめのお詫びとお知らせ",
@@ -124,25 +242,16 @@
         "importance": "high",
         "url": "https://txt-official.jp/news/4e7981189653",
         "badge": "OFFICIAL",
-        "id": 14
+        "id": 27
     },
     {
-        "title": "TOMORROW X TOGETHER、東京ドーム公演2日目生配信決定 5度目のワールドツアー - 山陽新聞",
+        "title": "TOMORROW X TOGETHER 、福岡公演の開幕にSNSも沸騰！熱気はそのまま年明けの東京ドームへ - ぴあエンタメ情報",
         "date": "2026-12-29",
         "category": "Live",
-        "desc": "メディア(JP): 山陽新聞",
+        "desc": "メディア(JP): ぴあエンタメ情報",
         "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2RmtvY0sxQThmVV9ZRkZ6MjJfT1VWTllXcGMyRkw2ZWJ2VmhlaEVCNHBXcE56c1d6Y2JmTGw1OGV6QUw2bVNEcU05blZwRmVWamlDWWI2MEZOd2JUUURtSXVBTi1OeTA?oc=5",
-        "id": 15
-    },
-    {
-        "title": "TOMORROW X TOGETHER 、福岡公演の開幕にSNSも沸騰！熱気はそのまま年明けの東京ドームへ（ぴあ） - Yahoo!ニュース",
-        "date": "2026-12-29",
-        "category": "Live",
-        "desc": "メディア(JP): Yahoo!ニュース",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CMTdqUjFsRWN4dktpNTNnTzluSUJINzFFNlpKRVBXOXpRTFFhZndpcVQyVU9yYTlELUlrMktSSVg3LXFOaUFJdmxVRkJLS3BoLTFpOHVleER5TVMtQ0JSN0I3OElpbndhc0Q4RmdKSnpJLWlkWUJ5TjJiU0pDR2c?oc=5",
-        "id": 16
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnVzd6RE1NeXdDNE5RVGdvSnBfb1MwN0ZDMXpWOTNyWHExWThZQVVkRU5ibkFLek84ZnhFWEhabGF2RE1lTXVVYTFpaXIwYk1VM0p2QWFlVlB2VnNCX0Y0?oc=5",
+        "id": 28
     },
     {
         "title": "TOMORROW X TOGETHER、3度目の日本ドームツアー決定 福岡、東京、大阪、愛知で全8公演 - 山陽新聞",
@@ -151,7 +260,34 @@
         "desc": "メディア(JP): 山陽新聞",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rMEQwRE84SmxPa3Jld0tvXzhOWF90c1pwUWZVNzZYdlZRTjQ1Ul9xaWxVUXRtSGZlUnI1NXV3ZTFTU2pTRWxEelFoWFhJZEhVbWd4cXItaE9INEU?oc=5",
-        "id": 17
+        "id": 29
+    },
+    {
+        "title": "Music Rewind 2026: TOMORROW X TOGETHER Created The PERFECT STORM This Year - The Honey POP",
+        "date": "2026-12-29",
+        "category": "News",
+        "desc": "メディア(US): The Honey POP",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGh2WktMSDNPN1BlRTZNajJNZk9EdFhSY1hXdEFSUXFfRWhhbmlNUkZNOG5XWTNUX0RZdndRZk1PYlY0VmhvVDdXNEFya29VWFFyUGJrLWc5bkc1dGZnRTNNWHowemZTRWZWTndrZ2R0aHVXX2JLSkRFTUc3bHBDZGhUXzB5UkVaamRJT3dOOVJtaUZtRVE?oc=5",
+        "id": 30
+    },
+    {
+        "title": "ACHR vs. TXT: Which Aerospace Stock Offers Stronger Growth Potential? - Zacks Investment Research",
+        "date": "2026-12-29",
+        "category": "News",
+        "desc": "メディア(US): Zacks Investment Research",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMk1vT21oajFpWWhpWWsxVUpFN3NfZDZQSHJHTEdwMDhQODBNOTlqc2k5blBSNWo2OGFBUU9HakdaZXdJaWhWS0FHNy1sZkxTQ0lxUU5sNW5HYkRVZnFZMzQtQlpXX29HTVQzcUNCTF8wNm13c2ZpREV5X3FaQkpiOXFKUWwtWWcxZVgyZDJhbVdaZUF1MnNYQlhxMEVhZ0MzemF0LWdadzlsVzA?oc=5",
+        "id": 31
+    },
+    {
+        "title": "Textron Inc. (TXT) options chain - Yahoo Finance UK",
+        "date": "2026-12-29",
+        "category": "News",
+        "desc": "メディア(US): Yahoo Finance UK",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0F0ZUhxbjFkNXV3SDZyR0V5VW9xS3BSdGhPQkJQeDRWYnB0eFdPUFlWclR5QXNkQ1FpaHpaaXpvWkdWdzJEQ0VYM1NTbHlveVRWT2tmbVZtOUpiV3B4MVNBVVRNUTV4c0NwN0RCVE9RQVI0TW5GS3FqRkdqSDhYaEd5bw?oc=5",
+        "id": 32
     },
     {
         "title": "【公式】『TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN』東京公演 MOA Membership (JP)特典受け取り予約サイト予約方法&ブース運営時間のご案内",
@@ -161,7 +297,7 @@
         "importance": "medium",
         "url": "https://txt-official.jp/news/9835c3a765cf",
         "badge": "OFFICIAL",
-        "id": 18
+        "id": 33
     },
     {
         "title": "TXT、ILLITら出演！12月28日放送「発表！今年イチバン聴いた歌」タイムテーブル解禁（Kstyle） - Yahoo!ニュース",
@@ -170,16 +306,7 @@
         "desc": "メディア(JP): Yahoo!ニュース",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b1BQeHRjRXBNLTRTZG4zZldPQXBPbnRsUktlMTN1WDZjX2E4eWhMXy1KMGJ4QXVjY1ZhT25RSnVrTnZERDEzX0Nnc05Oem10emk3elo3Rzd2eVFtbXVEaGdGZkF2NFdsNFZDUk5LTzlGeUQ2UzRzLUtGdk9XSjQ?oc=5",
-        "id": 19
-    },
-    {
-        "title": "TOMORROW X TOGETHER、幸せすぎて泣くファンは「からかいたくなります。可愛くて」2026年最後の日本ステージへ意気込み【今年イチバン聴いた歌】 - モデルプレス",
-        "date": "2026-12-28",
-        "category": "News",
-        "desc": "メディア(JP): モデルプレス",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5UTUxHTld2ZFgwQk51NWY0NXBvRGRlSmt5VnA0dHNKRzZJWUhXUy0zZnF0Rk8ySkhja05ncXlXbEFBWEk?oc=5",
-        "id": 20
+        "id": 34
     },
     {
         "title": "TOMORROW X TOGETHER「発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～」登場！「2026年最後に日本でやるステージなので、一生懸命良いステージをお届けします」【コメント】 - 日本テレビ",
@@ -188,7 +315,16 @@
         "desc": "メディア(JP): 日本テレビ",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oVlNjSFpvV0xkVlhPM0hadmNNTGZCaUhTZEhUYTBtMkFWNFpTUnhmelM3NlMtM1k1ekl2a1dGTk1heE1JaU1Xa1NrQld2eU00U1ZCNTFFNlJheDNWbml6Z0NGaV9FdmFFdUhjN2dGOWZqaEhNbHVZ?oc=5",
-        "id": 21
+        "id": 35
+    },
+    {
+        "title": "TOMORROW X TOGETHER、幸せすぎて泣くファンは「からかいたくなります。可愛くて」2026年最後の日本ステージへ意気込み【今年イチバン聴いた歌】 - モデルプレス",
+        "date": "2026-12-28",
+        "category": "News",
+        "desc": "メディア(JP): モデルプレス",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5UTUxHTld2ZFgwQk51NWY0NXBvRGRlSmt5VnA0dHNKRzZJWUhXUy0zZnF0Rk8ySkhja05ncXlXbEFBWEk?oc=5",
+        "id": 36
     },
     {
         "title": "TOMORROW X TOGETHER、幸せすぎて泣くファンは「からかいたくなります。可愛くて」2026年最後の日本ステージへ意気込み【今年イチバン聴いた歌】 (モデルプレス) - Yahoo!ニュース",
@@ -197,16 +333,7 @@
         "desc": "メディア(JP): Yahoo!ニュース",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR1M5YkVYTE0zNXJuOFFHRk8tVDkzU3ZmTEtwbVFYV0M0RTlqN2RZbkRlRGF4ZUNRUmlXUnp4NVRXakhVZEczT01lWHlJVEwxSzM3cWFMeGlsX2JrZmJGZFBZaWFQZ21fRjRMM3NNNDVxdTJCN0lJYWctUnNTT1RVd2ktSDlsd2x1cXk4djZn?oc=5",
-        "id": 22
-    },
-    {
-        "title": "[취재.txt] 모두의 구름도 키울 수 있을까 - 아이티데일리",
-        "date": "2026-12-28",
-        "category": "News",
-        "desc": "メディア(KR): 아이티데일리",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aa0FsZkJYWkxDT2dLUV9PNWRfeEpUUFdBRFFlU3BXX3QzZHhMWmY3WUJCWEluSjhtRzZfSFVlWGVuWGlteE9zMVNhUzJhTHBJNGc5blRuTUkzYUNWaUNqcmVkbXFKRV9k?oc=5",
-        "id": 23
+        "id": 37
     },
     {
         "title": "【公式】【12/30更新】TOMORROW X TOGETHER ‘PERFECT STORM’ プレミアムサイン会(Membership限定) 観覧枠追加決定！",
@@ -216,7 +343,7 @@
         "importance": "high",
         "url": "https://txt-official.jp/news/f0497170953a",
         "badge": "OFFICIAL",
-        "id": 24
+        "id": 38
     },
     {
         "title": "【公式】TOMORROW X TOGETHER ‘PERFECT STORM’ メンバー個別サイン会 日程追加決定！",
@@ -226,7 +353,16 @@
         "importance": "high",
         "url": "https://txt-official.jp/news/268ee4d1e297",
         "badge": "OFFICIAL",
-        "id": 25
+        "id": 39
+    },
+    {
+        "title": "rahul.txt (@aasman): \"boop \" - Substack",
+        "date": "2026-12-27",
+        "category": "News",
+        "desc": "メディア(US): Substack",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCQU1tb1Ntb0syek84cU5fOGRkZXhTbWZJWWpQS2Uwcmt0bUdxRmhOanQwZGxWRWp2YmJReEhST19lV213Njh6aWhjMHB2b01QUmFzVWlkTzk?oc=5",
+        "id": 40
     },
     {
         "title": "TOMORROW X TOGETHER 特設サイト - Lemino",
@@ -235,16 +371,7 @@
         "desc": "メディア(JP): Lemino",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vYmJWdHNXMXF6b2VOWGNjZklLN0dqbnVoV2REMmlneFRieXZLQUxvZlE0c2d5a2g0RU9oWjA0ZjZRYVpGWUVnWWhOLW9DcDZO?oc=5",
-        "id": 26
-    },
-    {
-        "title": "투모로우바이투게더, 발매 한 달도 안 됐는데 日 오리콘 연간 차트 '톱 20' - 조선일보",
-        "date": "2026-12-25",
-        "category": "News",
-        "desc": "メディア(KR): 조선일보",
-        "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWThHWHl1WGdKMlh6dWxEbkl2N1lEWEtJVHJLOXVaM0k0SjZQXzU4QUoxbENSUUxtQmZ5ejctZUJhUTgzS1VmdzV2VHZYcUU3dXltWlRKTjliUlJiZTJUOEJ3SWpZVzJlN0dHTS1ERjBzZ2VzalZDczVwWTFBekJGMjBYSFQ4eWpqamc?oc=5",
-        "id": 27
+        "id": 41
     },
     {
         "title": "【公式】『TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN』OFFICIAL MERCHANDISE会場販売に関するご案内【東京公演】",
@@ -254,16 +381,16 @@
         "importance": "high",
         "url": "https://txt-official.jp/news/4e690faf065f",
         "badge": "OFFICIAL",
-        "id": 28
+        "id": 42
     },
     {
-        "title": "TXT 월드투어 회당 236만 달러…직전 대비 27.6% 상승 - 글로벌이코노믹",
-        "date": "2026-12-24",
+        "title": "TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN POP-UP STORE東京会場、本日からスタート！ - PR TIMES",
+        "date": "2026-12-23",
         "category": "Live",
-        "desc": "メディア(KR): 글로벌이코노믹",
+        "desc": "メディア(JP): PR TIMES",
         "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZHlGOGViMjB4YlY0UXJ3b1ExU0R4TVVmQXAyTUNrQnhPNGJQRkhGRjZFTmRHWG8tMGZVTTJEUlVNdEJiUl9JX3N0WUdSd3RWODNrMU1YRFB3a1JPeldKRGV6WktkVTJybXB4RDdzZFVRdW1CWHpNWmdaenBlSGY0bnVJTkI1aDFSSmhOSw?oc=5",
-        "id": 29
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SU0JKTGtFNzF0V0R2cExoVnFxWGlhMTlkXzJMX3pZSE95S1hDbHFhQlJ4OFF4bFlfajdMaUtId3JHY09Ja05ZalRWY3BpZ2FSalFobmhtTEZRQ3QxZ1lZeFd3NXdLU1UyWEtv?oc=5",
+        "id": 43
     },
     {
         "title": "【公式】MOA Membership (JP) 会員規約の改定および更新ポリシー・有効期限の変更に関するお知らせ",
@@ -273,7 +400,7 @@
         "importance": "medium",
         "url": "https://txt-official.jp/news/3d449382bc2c",
         "badge": "OFFICIAL",
-        "id": 30
+        "id": 44
     },
     {
         "title": "【公式】『TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN』東京公演記念オンラインラッキードロー&会場CD販売限定特典決定！",
@@ -283,7 +410,7 @@
         "importance": "high",
         "url": "https://txt-official.jp/news/1827f77cff29",
         "badge": "OFFICIAL",
-        "id": 31
+        "id": 45
     },
     {
         "title": "【公式】『TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN』東京公演 会場CD販売限定購入特典のご案内",
@@ -293,7 +420,7 @@
         "importance": "high",
         "url": "https://txt-official.jp/news/789af395ac25",
         "badge": "OFFICIAL",
-        "id": 32
+        "id": 46
     },
     {
         "title": "【公式】『TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN』東京公演記念オンラインラッキードローのご案内",
@@ -303,17 +430,7 @@
         "importance": "high",
         "url": "https://txt-official.jp/news/2ee7672e1f1f",
         "badge": "OFFICIAL",
-        "id": 33
-    },
-    {
-        "title": "【公式】12月28日(月) 日本テレビ系『発表！今年イチバン聴いた歌〜年間ミュージックアワード 2026〜』の番組観覧にMOA Membership (JP) 会員様をご招待！",
-        "date": "2026-12-19",
-        "category": "News",
-        "desc": "公式カテゴリ: [MEDIA]",
-        "importance": "medium",
-        "url": "https://txt-official.jp/news/4c01e2999e03",
-        "badge": "OFFICIAL",
-        "id": 34
+        "id": 47
     },
     {
         "title": "TOMORROW X TOGETHERの公式キャラクター『PPULBATU（プルバトゥ）』が日本初上陸！12月15日より全国の対象店舗にて販売開始 | 株式会社ウエニ貿易のプレスリリース - PR TIMES",
@@ -322,25 +439,43 @@
         "desc": "メディア(JP): PR TIMES",
         "importance": "high",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oc3dJVWo3S21DaXRINDV4Y0MtekE0RmtvT0RsR3poZ1NBckN4bmQ5dGc1eVVscTEwdFcyd0RNRVk4djRsSnYzWW9xWFpjak5Lb1VKdDFpNzFhYk1wNUFwQW9fWEZPeEc4UUIw?oc=5",
-        "id": 35
+        "id": 48
     },
     {
-        "title": "유엔연단 오른 TXT, 세계지도자들에 \"아이들 목소리 들어달라\" - 연합뉴스",
+        "title": "TXT、国連で800人を前に共感・連帯の重要性をスピーチ「子どもたちのためにより良い未来を」（Kstyle） - Yahoo!ニュース",
         "date": "2026-12-12",
         "category": "News",
-        "desc": "メディア(KR): 연합뉴스",
+        "desc": "メディア(JP): Yahoo!ニュース",
         "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EM3RfY1ZUZE80Sk1hNkwxS2xqWDFXdFBXUWc1blJLakxFTkRfeFBqaDNHcUZ0aXRlUUpjUjh0elB4Y2ctMUtITnM1YXE3NWdhWUMzR2ZnQUFCdDjSAWBBVV95cUxOYUFLNGhsWG9pS1hGM2xoQ0VqVC1rR1NkeEpKeVJ1TWZGU1dnaENLclU3cVpHWWx5YlZjbV95aGdpVm12XzI4Tnc4ZFVIaDFRRFJLbldQa0dGUF8zU3ZNQUc?oc=5",
-        "id": 36
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LTXF3RU9TdFkyVE50eVpMQkFmZnpwSUpESGtud0lLNFZZUm0tcE9NdDBEaENBbTdCblhVdlltRzRPXzA4WG1Ec2JhSVZPRUVrcWliRmFDNmpOc2pNMmtvak5UQy0tUmhmeHBpWEtubTlaNmtVZUJhWVhtMmhuWHc?oc=5",
+        "id": 49
     },
     {
-        "title": "TOMORROW X TOGETHERの日本ドームツアー『TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN』開催記念背景ジャックを「tenki.jp」で実施！ - 一般財団法人 日本気象協会",
-        "date": "2026-12-07",
-        "category": "Live",
-        "desc": "メディア(JP): 一般財団法人 日本気象協会",
+        "title": "Tomorrow x Together Share Message About Youth Mental Health at UN (Exclusive Photos) - People.com",
+        "date": "2026-12-12",
+        "category": "News",
+        "desc": "メディア(US): People.com",
         "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02czI5RC00emREMWw4T0JOY0pMeXpaSWk1UEVCNXpPa3dzcXVpcENjUzNGWVRnMmR1YU55dlZhRFZmQkpZSHRRbllmXzU5RnBnZy1F?oc=5",
-        "id": 37
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeTdZbGxJN0dUS1NqNlQ4UVhrMFFGczAxSThfQVFHSDhxbk9lWmtLNmNvTFFYR3FwenBfcWEtMUQwMHVZbTZUR1dGcTlINUFOUGFZYV9lNFgyZXFQMU1yVl93UXZjaldydjY3WXVqeDdnU1czMTc1LXJfWjU5czlpSm8wSTU0WGNyaVFBT3RiNGNNVjlOR2p1eDVKS3prMk9Eczh6Q2hGcm4wRkdxT0xJ?oc=5",
+        "id": 50
+    },
+    {
+        "title": "TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event - Billboard",
+        "date": "2026-12-11",
+        "category": "News",
+        "desc": "メディア(US): Billboard",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWhBaHVONjVYSFQ2SF9sU3diZ0FTSV9kS0VYX3p1eXFFaWNndzEyemt3cnU2UUUtMDBYakp2eHI4ZHFkNExYTUhRcXFpbi0yQ0dyVlQxTUV2bjdTOGtxcXFWcnQ2NWJHcDM0NW9vWlBtWVVKXzZqUG9PNkZyM1M5dEtJRDVXS2JYUC15S0JxcUdmaHVQR0ZpNThZX29XSnVhN0EwMGVVc3F4SzVSeVc4?oc=5",
+        "id": 51
+    },
+    {
+        "title": "TOMORROW X TOGETHER & Yeonjun Tease 'Lots Of Surprises' On Tour At Jingle Ball - WiLD 94.9",
+        "date": "2026-12-11",
+        "category": "Live",
+        "desc": "メディア(US): WiLD 94.9",
+        "importance": "medium",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeThQSTNfc3poV0VHVlptQXp5alB3S2tmOVA0SW1XYVRoM0xEc190cnNBNzZsRkVIcmVQclZubzlvODJLS1FwRHpYcWVNM1Y0TURaUkppcTRQNm92M1RyUWlSNVNRSFgzZWdLUmVwVkdreTFIME9hNlczcnBZRFItemxOYlFjNnVCZW1rSWZRdDVkdm9zZ3dLUGxlNUR1U3hzT2QyOFVaZHNoZHJRUk55TWxKaVJhUjhCMWFoM3JR?oc=5",
+        "id": 52
     },
     {
         "title": "「TOMORROW X TOGETHER ＜STEAL THE WIND＞ THE MAGIC WORLD IN FUKUOKA」と連動し、西鉄福岡（天神）駅と天神の商業施設でコラボ企画開催！ | 西日本鉄道株式会社のプレスリリース - PR TIMES",
@@ -349,7 +484,7 @@
         "desc": "メディア(JP): PR TIMES",
         "importance": "high",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02YWx5TmRadTNLSGZZSUFWTkd2Mm1HU3Q2Vkl0YXlvSmRmLVpRWmU5c2dWc0plbVR0cWFZNE4za2g5TUxXY0t2XzI3Vnh3ZWdBbURmdVlBcnROcTVRWTM1VWtXUmpBeHNhcXBV?oc=5",
-        "id": 38
+        "id": 53
     },
     {
         "title": "「tenki.jp」でTOMORROW X TOGETHER 9th Mini Album『PERFECT STORM』の発売を記念した背景ジャックを実施！ - 一般財団法人 日本気象協会",
@@ -358,15 +493,15 @@
         "desc": "メディア(JP): 一般財団法人 日本気象協会",
         "importance": "medium",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpcDRMYmdhRnBCeFFpSUtxc280NVJmb1hqM3NTZVA0dUQyTUFoX3l5emNrYVhsSHg4M3BtMVpLMWZqSldvUDduZGFxWEVrMEtpakdF?oc=5",
-        "id": 39
+        "id": 54
     },
     {
-        "title": "TOMORROW X TOGETHER ‘PERFECT STORM’ CD購入特典絵柄公開！ - UNIVERSAL MUSIC JAPAN",
-        "date": "2026-11-02",
-        "category": "News",
-        "desc": "メディア(JP): UNIVERSAL MUSIC JAPAN",
+        "title": "TOMORROW X TOGETHER On Their New EP, ‘PERFECT STORM,’ And World Tour - Forbes",
+        "date": "2026-11-16",
+        "category": "Live",
+        "desc": "メディア(US): Forbes",
         "importance": "medium",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53akxzNV9BNVVFOWJDZDJpcUZBSEV3dXVXY0dRaTdKZnhkQndrTmhZSmhYY244MzZxcGRNajJDV2ZLR3h0enJUcHpyNDVhbjFrcVlLcWU5VC1vY204QnZUeGY0VHM?oc=5",
-        "id": 40
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBYLXd0ZFU1cWhYcWMxai1fOTRPa0xGRUF3VU1fWTNvRldTQkZ0NkpPYkE0cWl1dzJIN1BhbEN1ZE5rcFBvS0N3S3hSSE9NaXZtdERVNWtWSV82UWFBMWZBU2FqMExHa0tXeVlSTnEzLXloV3djN1licGMzSWtJUWM5SkRFeXlERkZWOE1SQjBKU0dkNzZZakFNbHBtV0hQM2F5Zi1tQkkybFlOSnZpeXJNV2tEWU0xclE?oc=5",
+        "id": 55
     }
 ]
